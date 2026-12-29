@@ -5,7 +5,7 @@ import { projects, work } from "@/content/home";
 
 export function WorkSection() {
   return (
-    <section id="work" className="border">
+    <section className="border">
       <SectionHeader label={work.label} heading={work.heading} />
       <ul className="grid gap-px border-y bg-border md:grid-cols-2">
         {projects.map((project) => (

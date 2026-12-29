@@ -3,10 +3,9 @@ import { TargetIcon } from "@/components/atoms/target-icon";
 import { HeroActions } from "@/components/molecules/hero-actions";
 import { HeroIntro } from "@/components/molecules/hero-intro";
 import { Marquee } from "@/components/molecules/marquee";
-import { MenuList } from "@/components/molecules/menu-list";
-import { SocialLinks } from "@/components/molecules/social-links";
+import { VerticalLinks } from "@/components/molecules/vertical-links";
 import { hero } from "@/content/home";
-import { navigation, socials } from "@/content/site";
+import { socials } from "@/content/site";
 
 /** Photo on the left, introduction on the right. */
 export function HeroSection() {
@@ -18,14 +17,13 @@ export function HeroSection() {
         <div className="flex justify-between gap-8">
           <div className="flex grow flex-col justify-between gap-12">
             <HeroIntro />
-            <HeroActions />
-            <div className="flex items-end justify-between">
-              <MenuList items={navigation} />
+            <div className="flex flex-wrap items-end justify-between gap-8">
+              <HeroActions />
               <TargetIcon />
             </div>
           </div>
-          <div className="hidden text-primary sm:block">
-            <SocialLinks links={socials} vertical />
+          <div className="hidden sm:block">
+            <VerticalLinks links={socials} />
           </div>
         </div>
       </div>

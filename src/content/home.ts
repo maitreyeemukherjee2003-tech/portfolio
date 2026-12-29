@@ -2,7 +2,7 @@ import eliteRetreat from "@/images/elite-retreat.jpg";
 import heroPhoto from "@/images/maitreyee-hero.jpg";
 import aboutPhoto from "@/images/maitreyee-laptop.jpg";
 import runwayRooms from "@/images/runway-rooms.jpg";
-import { site } from "./site";
+import { discoveryCallHref } from "./site";
 import type { Feature, ProcessStep, Project, Stat } from "./types";
 
 export const hero = {
@@ -11,8 +11,8 @@ export const hero = {
   heading: "I help ambitious brands turn attention into momentum.",
   intro:
     "Social media strategy, scroll-stopping content and short-form video that turn your online presence into a place people want to return to.",
-  primaryAction: { label: "Start a conversation", href: "#contact" },
-  secondaryAction: { label: "View selected work", href: "#work" },
+  primaryAction: { label: "Start a conversation", href: "/contact" },
+  secondaryAction: { label: "View selected work", href: "/work" },
   photo: {
     src: heroPhoto,
     alt: "Maitreyee working at a laptop, surrounded by handwritten notes about creative strategy, film and storytelling",
@@ -23,7 +23,7 @@ export const discoveryCall = {
   heading: "Let’s build something meaningful",
   description:
     "Whether you need a clearer marketing strategy, stronger content or creative direction, let’s talk about what your brand needs next.",
-  action: { label: "Book a Discovery Call", href: "https://calendar.app.google/SGmZ5fs5h7matuYS6" },
+  action: { label: "Book a Discovery Call", href: discoveryCallHref },
   note: "Complimentary 30-minute conversation",
 };
 
@@ -72,7 +72,7 @@ export const features: Feature[] = [
 export const work = {
   label: "Selected work",
   heading: "Creative work across film, content and campaigns.",
-  allWork: { label: "View all work", href: "https://canva.link/campaing-case-studies" },
+  allWork: { label: "View all work", href: "/work" },
 };
 
 export const projects: Project[] = [
@@ -120,11 +120,12 @@ export const about = {
     "From shaping content direction to producing short form video and building stronger digital presence, I bring together strategy, creativity and a hands-on understanding of what makes content connect.",
   ],
   photo: { src: aboutPhoto, alt: "Maitreyee working on a laptop in a café" },
+  action: { label: "More about me", href: "/about" },
 };
 
 export const contact = {
   label: "Let’s make your presence count",
   heading: "Ready when you are.",
   description: "Have a launch, a shift, or an idea that needs a clearer voice? Let’s talk.",
-  action: { label: "Say hello", href: site.emailHref },
+  action: { label: "Say hello", href: "/contact" },
 };

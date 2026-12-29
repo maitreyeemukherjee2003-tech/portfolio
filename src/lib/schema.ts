@@ -1,4 +1,5 @@
 import { hero } from "@/content/home";
+import { packages } from "@/content/services";
 import { site, socials } from "@/content/site";
 
 const personId = `${site.url}/#person`;
@@ -27,4 +28,30 @@ export const siteSchema = {
       publisher: { "@id": personId },
     },
   ],
+};
+
+/** Service packages with prices, for the services page. */
+export const servicesSchema = {
+  "@context": "https://schema.org",
+  "@graph": packages.map((item) => ({
+    "@type": "Service",
+    name: item.name,
+    serviceType: item.label,
+    description: item.audience,
+    url: `${site.url}/services`,
+    provider: { "@id": personId },
+    offers: {
+      "@type": "Offer",
+      price: item.price,
+      priceCurrency: "GBP",
+      ...(item.monthly && {
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: item.price,
+          priceCurrency: "GBP",
+          unitCode: "MON",
+        },
+      }),
+    },
+  })),
 };

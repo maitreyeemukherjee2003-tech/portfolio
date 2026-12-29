@@ -6,7 +6,7 @@ import { ActionButton } from "./action-button";
 type CalloutBannerProps = {
   label?: string;
   heading: string;
-  description: string;
+  description?: string;
   action: LinkItem;
   note?: string;
 };
@@ -20,7 +20,7 @@ export function CalloutBanner({ label, heading, description, action, note }: Cal
         <SectionHeading>{heading}</SectionHeading>
       </div>
       <div className="space-y-6">
-        <p>{description}</p>
+        {description && <p>{description}</p>}
         <ActionButton action={action} variant="secondary" />
         {note && <p className="text-sm">{note}</p>}
       </div>

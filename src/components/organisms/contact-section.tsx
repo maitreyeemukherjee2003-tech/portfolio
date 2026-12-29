@@ -3,7 +3,7 @@ import { contact } from "@/content/home";
 
 export function ContactSection() {
   return (
-    <section id="contact">
+    <section>
       <CalloutBanner {...contact} />
     </section>
   );

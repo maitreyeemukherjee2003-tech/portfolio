@@ -1,4 +1,4 @@
-const COPIES_PER_HALF = 6;
+const COPIES_PER_HALF = 10;
 
 /** Scrolling message bar. Screen readers get the message once. */
 export function Marquee({ message }: { message: string }) {

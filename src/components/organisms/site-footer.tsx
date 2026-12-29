@@ -1,5 +1,5 @@
-import { SocialLinks } from "@/components/molecules/social-links";
-import { site, socials } from "@/content/site";
+import { LinkRow } from "@/components/molecules/link-row";
+import { navigation, site, socials } from "@/content/site";
 
 export function SiteFooter() {
   return (
@@ -10,7 +10,10 @@ export function SiteFooter() {
           <p className="text-sm text-muted-foreground">{site.tagline}</p>
           <p className="mt-6 text-sm text-muted-foreground">© 2026 {site.name}</p>
         </div>
-        <SocialLinks links={[...socials, { label: "Email", href: site.emailHref }]} />
+        <div className="space-y-4">
+          <LinkRow links={navigation} />
+          <LinkRow links={[...socials, { label: "Email", href: `mailto:${site.email}` }]} />
+        </div>
       </div>
     </footer>
   );

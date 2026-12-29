@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { site } from "@/content/site";
+import { navigation, site } from "@/content/site";
 
-/** Add an entry here for every new page. */
+/** Home plus every page in the main navigation. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: site.url }];
+  return [{ url: site.url }, ...navigation.map((item) => ({ url: `${site.url}${item.href}` }))];
 }

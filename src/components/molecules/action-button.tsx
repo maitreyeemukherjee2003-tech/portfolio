@@ -1,4 +1,5 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { SmartLink } from "@/components/atoms/smart-link";
 import { Button } from "@/components/ui/button";
 import type { LinkItem } from "@/content/types";
 
@@ -10,10 +11,10 @@ export function ActionButton({ action, variant }: ActionButtonProps) {
 
   return (
     <Button asChild variant={variant} size="lg">
-      <a href={action.href}>
+      <SmartLink href={action.href}>
         {action.label}
         <Arrow aria-hidden />
-      </a>
+      </SmartLink>
     </Button>
   );
 }

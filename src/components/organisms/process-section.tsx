@@ -1,13 +1,15 @@
 import { ProcessStepCard } from "@/components/molecules/process-step-card";
 import { SectionHeader } from "@/components/molecules/section-header";
-import { process, processSteps } from "@/content/home";
+import type { ProcessStep } from "@/content/types";
 
-export function ProcessSection() {
+type ProcessSectionProps = { label: string; heading: string; steps: ProcessStep[] };
+
+export function ProcessSection({ label, heading, steps }: ProcessSectionProps) {
   return (
     <section className="border">
-      <SectionHeader {...process} />
+      <SectionHeader label={label} heading={heading} />
       <ol className="grid gap-px border-t bg-border md:grid-cols-3">
-        {processSteps.map((step, index) => (
+        {steps.map((step, index) => (
           <li key={step.title}>
             <ProcessStepCard step={step} number={index + 1} />
           </li>

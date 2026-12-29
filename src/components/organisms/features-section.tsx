@@ -4,7 +4,7 @@ import { features, services } from "@/content/home";
 
 export function FeaturesSection() {
   return (
-    <section id="services" className="border">
+    <section className="border">
       <SectionHeader {...services} />
       <ul className="grid gap-px border-t bg-border lg:grid-cols-3">
         {features.map((feature, index) => (
