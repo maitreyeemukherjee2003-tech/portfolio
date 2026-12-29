@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/*
+ * 8-point grid: Tailwind's unit stays at 4px so shadcn components keep working,
+ * and we only use EVEN steps (2 = 8px, 4 = 16px, 6 = 24px ...).
+ * `npm run lint:spacing` enforces this. Line heights are multiples of 8px too.
+ */
+:root {
+  --paper: #f5f2e7;
+  --ink: #272727;
+  --ink-muted: #5f5d56;
+  --line: #b6b5ae;
+  /* Reference orange: large type and graphics only (3:1 contrast). */
+  --vermilion: #db6540;
+  /* Darker step for small text and filled areas (4.5:1 contrast). */
+  --vermilion-strong: #b8421e;
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-muted-foreground: var(--ink-muted);
+  --color-border: var(--line);
+  --color-ring: var(--vermilion-strong);
+  --color-brand: var(--vermilion);
+  --color-primary: var(--vermilion-strong);
+  --color-primary-foreground: var(--paper);
+
+  --font-sans: var(--font-manrope), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.5rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-title: 1.5rem;
+  --text-title--line-height: 1.5rem;
+  --text-heading: 2.5rem;
+  --text-heading--line-height: 2.5rem;
+  --text-display: 3.5rem;
+  --text-display--line-height: 3.5rem;
+
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+  }
+
+  body {
+    @apply bg-background font-mono text-base text-foreground antialiased;
+  }
+
+  /* Paper grain over the whole page. */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0.16;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Faint drafting grid shown behind an active feature card. */
+@utility drafting-grid {
+  background-image:
+    linear-gradient(to right, rgb(39 39 39 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(39 39 39 / 0.06) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}

@@ -1,0 +1,24 @@
+import { CornerMarks } from "@/components/atoms/corner-marks";
+import { LayersIllustration } from "@/components/atoms/illustrations/layers-illustration";
+import { SectionHeading } from "@/components/atoms/section-heading";
+import { SectionLabel } from "@/components/atoms/section-label";
+import { ActionButton } from "@/components/molecules/action-button";
+import { venture } from "@/content/home";
+
+/** Introduces NUV, Maitreyee's own platform. */
+export function VentureSection() {
+  return (
+    <section className="grid border lg:grid-cols-2">
+      <div className="p-6 lg:px-8 lg:py-24">
+        <SectionLabel>{venture.label}</SectionLabel>
+        <SectionHeading className="text-brand">{venture.heading}</SectionHeading>
+        <p className="mt-8 mb-8 max-w-lg">{venture.description}</p>
+        <ActionButton action={venture.action} />
+      </div>
+      <div className="drafting-grid relative flex items-center justify-center border-t py-16 lg:border-t-0 lg:border-l">
+        <CornerMarks />
+        <LayersIllustration />
+      </div>
+    </section>
+  );
+}
