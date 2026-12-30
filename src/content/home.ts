@@ -1,7 +1,7 @@
 import eliteRetreat from "@/images/elite-retreat.jpg";
 import heroPhoto from "@/images/maitreyee-hero.jpg";
-import aboutPhoto from "@/images/maitreyee-laptop.jpg";
 import runwayRooms from "@/images/runway-rooms.jpg";
+import { biography } from "./about";
 import { discoveryCallHref } from "./site";
 import type { Feature, ProcessStep, Project, Stat } from "./types";
 
@@ -115,11 +115,7 @@ export const processSteps: ProcessStep[] = [
 export const about = {
   label: "About Maitreyee",
   heading: "Thoughtful storytelling. Creative thinking. Marketing with purpose.",
-  paragraphs: [
-    "I’m Maitreyee, a social media and content marketing specialist with a background in creative production and film. I work with founders, brands and growing businesses to turn ideas into clear strategies, engaging content and stories people actually want to pay attention to.",
-    "From shaping content direction to producing short form video and building stronger digital presence, I bring together strategy, creativity and a hands-on understanding of what makes content connect.",
-  ],
-  photo: { src: aboutPhoto, alt: "Maitreyee working on a laptop in a café" },
+  ...biography,
   action: { label: "More about me", href: "/about" },
 };
 

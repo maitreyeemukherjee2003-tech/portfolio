@@ -6,11 +6,14 @@ export const aboutIntro = {
   heading: "Strategy, storytelling and a good eye for what makes people stop.",
 };
 
+/** Shared by the About page and the homepage About section. */
 export const biography = {
   photo: { src: portrait, alt: "Maitreyee working on a laptop in a café" },
   paragraphs: [
-    "I’m Maitreyee Mukherjee, a social media and content marketing specialist with a background in creative production, filmmaking and visual storytelling.",
-    "I work with founders, growing brands and ambitious businesses to turn ideas into content that feels clear, considered and worth paying attention to. My approach sits somewhere between strategy and creativity, because good content needs both.",
+    "I’m Maitreyee Mukherjee, a social media and content marketing specialist, creative producer and founder of NUV, a platform built to connect creators with opportunities.",
+    "With a background in filmmaking, creative production and visual storytelling, I work with founders, growing brands and ambitious businesses to turn ideas into content that feels clear, considered and worth paying attention to.",
+    "Alongside my client work, I’m building NUV and exploring the intersection of creativity, technology and the creator economy.",
+    "My approach sits somewhere between strategy and creativity, because good marketing needs both. I believe in thoughtful ideas, strong storytelling and creative work that serves a purpose.",
   ],
 };
 
