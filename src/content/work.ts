@@ -67,7 +67,7 @@ export const fullCaseStudy = {
 
 export const film = {
   heading: "Film & Post-Production",
-  href: "https://drive.google.com/file/d/10nCYG86xm84R_dfL3WU0Yvl0ptXdumdu/view",
+  href: "https://drive.google.com/file/d/10JN39lyCUCoazW83kUFs7MbxUBr7h4Kf/view?usp=sharing",
   photo: { src: filmShowreel, alt: "Every Frame Counts: the film editing showreel of Maitreyee Mukherjee" },
 };
 
