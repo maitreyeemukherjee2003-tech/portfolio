@@ -9,7 +9,7 @@ export function FeatureCardLabel({ tag, number }: FeatureCardLabelProps) {
       <p className="flex items-center text-sm uppercase">
         <span
           aria-hidden
-          className="h-2 w-0 bg-brand transition-all group-hover:mr-2 group-hover:w-2 motion-reduce:transition-none"
+          className="h-2 w-0 bg-primary transition-all group-hover:mr-2 group-hover:w-2 motion-reduce:transition-none"
         />
         {tag}
       </p>

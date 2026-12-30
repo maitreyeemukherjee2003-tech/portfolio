@@ -20,5 +20,5 @@ export const dashed = { strokeDasharray: "8 4 2 4" };
 /** Hides the lines behind a shape. */
 export const solid = "fill-background";
 
-/** The one detail that turns orange when its card is hovered. */
-export const accent = "fill-background transition-colors group-hover:fill-brand";
+/** The one detail that turns burgundy when its card is hovered. */
+export const accent = "fill-background transition-colors group-hover:fill-primary";

@@ -6,25 +6,32 @@
  * `npm run lint:spacing` enforces this. Line heights are multiples of 8px too.
  */
 :root {
-  --paper: #f5f2e7;
-  --ink: #272727;
-  --ink-muted: #5f5d56;
-  --line: #b6b5ae;
-  /* Reference orange: large type and graphics only (3:1 contrast). */
-  --vermilion: #db6540;
-  /* Darker step for small text and filled areas (4.5:1 contrast). */
-  --vermilion-strong: #b8421e;
+  --cream: #f3ebde;
+  --ink: #241a1c;
+  --ink-muted: #594b4b;
+  --line: #c9b8ae;
+  /* Strong accent: headings, buttons, solid blocks. */
+  --burgundy: #630625;
+  /* Soft accent: highlights and gradients, never text on cream. */
+  --baby-pink: #f5b7bd;
+  /* Baby pink mixed into cream, for quiet backgrounds. */
+  --blush: #f5ddd4;
+  /* Where pink meets burgundy, for gradient depth only. */
+  --rose: #cf6b7d;
 }
 
 @theme inline {
-  --color-background: var(--paper);
+  --color-background: var(--cream);
   --color-foreground: var(--ink);
   --color-muted-foreground: var(--ink-muted);
   --color-border: var(--line);
-  --color-ring: var(--vermilion-strong);
-  --color-brand: var(--vermilion);
-  --color-primary: var(--vermilion-strong);
-  --color-primary-foreground: var(--paper);
+  --color-ring: var(--burgundy);
+  --color-primary: var(--burgundy);
+  --color-primary-foreground: var(--cream);
+  --color-secondary: var(--blush);
+  --color-secondary-foreground: var(--burgundy);
+  --color-accent: var(--baby-pink);
+  --color-accent-foreground: var(--burgundy);
 
   --font-sans: var(--font-manrope), sans-serif;
   --font-mono: var(--font-jetbrains-mono), monospace;
@@ -74,6 +81,10 @@
     @apply bg-background font-mono text-base text-foreground antialiased;
   }
 
+  ::selection {
+    @apply bg-accent text-accent-foreground;
+  }
+
   /* Paper grain over the whole page. */
   body::after {
     content: "";
@@ -96,7 +107,34 @@
 /* Faint drafting grid shown behind an active feature card. */
 @utility drafting-grid {
   background-image:
-    linear-gradient(to right, rgb(39 39 39 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(39 39 39 / 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgb(99 6 37 / 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(99 6 37 / 0.08) 1px, transparent 1px);
   background-size: 4rem 4rem;
+}
+
+/* Page-top glow: a rose ribbon curling around cream, with pink haze on the left. */
+@utility gradient-glow {
+  background-image:
+    radial-gradient(
+      ellipse min(36rem, 72vw) min(24rem, 56vw) at 88% -4%,
+      transparent 48%,
+      rgb(207 107 125 / 0.7) 68%,
+      transparent 100%
+    ),
+    radial-gradient(ellipse min(40rem, 96vw) 28rem at 60% 24%, rgb(245 183 189 / 0.85), transparent 72%),
+    radial-gradient(ellipse min(28rem, 40vw) 36rem at 0% 32%, rgb(207 107 125 / 0.45), transparent 72%),
+    radial-gradient(ellipse min(48rem, 96vw) 32rem at 16% 64%, rgb(245 183 189 / 0.7), transparent 72%);
+}
+
+/* Quiet pink wash for panels. */
+@utility gradient-blush {
+  background-image:
+    radial-gradient(ellipse 70% 120% at 100% 0%, var(--baby-pink), transparent 72%),
+    linear-gradient(var(--blush), var(--blush));
+}
+
+/* Burgundy with light catching one corner. */
+@utility gradient-burgundy {
+  background-color: var(--burgundy);
+  background-image: radial-gradient(ellipse 60% 140% at 0% 0%, rgb(207 107 125 / 0.45), transparent 72%);
 }

@@ -4,7 +4,7 @@ import { contact } from "@/content/home";
 export function ContactSection() {
   return (
     <section>
-      <CalloutBanner {...contact} />
+      <CalloutBanner {...contact} tone="soft" />
     </section>
   );
 }

@@ -7,8 +7,9 @@ export function FeatureCardArt({ illustration }: { illustration: IllustrationNam
   const Illustration = illustrations[illustration];
 
   return (
-    <div className="relative flex justify-center py-16 text-muted-foreground/60 transition-colors group-hover:text-foreground">
-      <div className="drafting-grid absolute inset-0 opacity-0 transition-opacity group-hover:opacity-100">
+    <div className="relative flex justify-center py-16 text-muted-foreground/60 transition-colors group-hover:text-primary">
+      <div className="absolute inset-0 bg-secondary opacity-0 transition-opacity group-hover:opacity-100">
+        <div className="drafting-grid absolute inset-0" />
         <CornerMarks />
       </div>
       <Illustration />

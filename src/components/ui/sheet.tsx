@@ -16,7 +16,7 @@ function SheetContent({ className, ...props }: React.ComponentProps<typeof Sheet
       <SheetPrimitive.Content
         data-slot="sheet-content"
         className={cn(
-          "fixed inset-0 z-40 flex flex-col overflow-y-auto bg-background outline-none data-[state=open]:animate-menu-in motion-reduce:animate-none",
+          "fixed inset-0 z-40 flex flex-col overflow-y-auto bg-background gradient-glow outline-none data-[state=open]:animate-menu-in motion-reduce:animate-none",
           className,
         )}
         {...props}
