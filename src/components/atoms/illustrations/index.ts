@@ -1,12 +1,10 @@
 import type { IllustrationName } from "@/content/types";
-import { CubeIllustration } from "./cube-illustration";
-import { LayersIllustration } from "./layers-illustration";
-import { OrbitIllustration } from "./orbit-illustration";
-import { PrismIllustration } from "./prism-illustration";
+import { ContentRoadmapIllustration } from "./content-roadmap-illustration";
+import { FilmToPhoneIllustration } from "./film-to-phone-illustration";
+import { IdeaToAssetIllustration } from "./idea-to-asset-illustration";
 
 export const illustrations: Record<IllustrationName, React.ComponentType> = {
-  prism: PrismIllustration,
-  cube: CubeIllustration,
-  orbit: OrbitIllustration,
-  layers: LayersIllustration,
+  contentRoadmap: ContentRoadmapIllustration,
+  ideaToAsset: IdeaToAssetIllustration,
+  filmToPhone: FilmToPhoneIllustration,
 };

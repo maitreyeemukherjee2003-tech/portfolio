@@ -6,7 +6,7 @@ export type Photo = { src: StaticImageData; alt: string };
 
 export type Stat = { value: string; label: string };
 
-export type IllustrationName = "prism" | "cube" | "orbit" | "layers";
+export type IllustrationName = "contentRoadmap" | "ideaToAsset" | "filmToPhone";
 
 export type Feature = { title: string; description: string; tag: string; illustration: IllustrationName };
 

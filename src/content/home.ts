@@ -51,21 +51,21 @@ export const features: Feature[] = [
     tag: "Strategy",
     title: "Social strategy",
     description: "A clear editorial direction, designed around what your audience needs to hear next.",
-    illustration: "prism",
+    illustration: "contentRoadmap",
   },
   {
     tag: "Direction",
     title: "Content & Creative Direction",
     description:
       "From the initial idea to the final asset, I shape content that feels considered, distinctive and true to your brand.",
-    illustration: "cube",
+    illustration: "ideaToAsset",
   },
   {
     tag: "Content",
     title: "Short-form video",
     description:
       "Concepting, filming and editing short-form content designed to capture attention and keep people watching.",
-    illustration: "orbit",
+    illustration: "filmToPhone",
   },
 ];
 

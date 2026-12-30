@@ -1,5 +1,5 @@
 import { CornerMarks } from "@/components/atoms/corner-marks";
-import { LayersIllustration } from "@/components/atoms/illustrations/layers-illustration";
+import { CreatorNetworkIllustration } from "@/components/atoms/illustrations/creator-network-illustration";
 import { SectionHeading } from "@/components/atoms/section-heading";
 import { SectionLabel } from "@/components/atoms/section-label";
 import { ActionButton } from "@/components/molecules/action-button";
@@ -15,9 +15,9 @@ export function VentureSection() {
         <p className="mt-8 mb-8 max-w-lg">{venture.description}</p>
         <ActionButton action={venture.action} />
       </div>
-      <div className="drafting-grid relative flex items-center justify-center border-t py-16 lg:border-t-0 lg:border-l">
+      <div className="group drafting-grid relative flex items-center justify-center border-t py-16 lg:border-t-0 lg:border-l">
         <CornerMarks />
-        <LayersIllustration />
+        <CreatorNetworkIllustration />
       </div>
     </section>
   );
